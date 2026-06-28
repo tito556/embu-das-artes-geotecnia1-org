@@ -1,0 +1,39 @@
+# Geotecnia1 — Embu das Artes
+
+> Geotechnical engineering services in Embu das Artes, Brasil.
+
+## Services
+- [Cbr Viario](https://embu-das-artes.geotecnia1.org/cbr-viario/)
+- [Colunas Brita](https://embu-das-artes.geotecnia1.org/colunas-brita/)
+- [Densidade Cone Areia](https://embu-das-artes.geotecnia1.org/densidade-cone-areia/)
+- [Ensaio Placa Carga](https://embu-das-artes.geotecnia1.org/ensaio-placa-carga/)
+- [Escavacoes](https://embu-das-artes.geotecnia1.org/escavacoes/)
+- [Escavacoes Profundas](https://embu-das-artes.geotecnia1.org/escavacoes-profundas/)
+- [Estabilidade Taludes](https://embu-das-artes.geotecnia1.org/estabilidade-taludes/)
+- [Estacas](https://embu-das-artes.geotecnia1.org/estacas/)
+- [Fundacoes](https://embu-das-artes.geotecnia1.org/fundacoes/)
+- [Geofisica](https://embu-das-artes.geotecnia1.org/geofisica/)
+- [Geotecnia Viaria](https://embu-das-artes.geotecnia1.org/geotecnia-viaria/)
+- [Granulometria](https://embu-das-artes.geotecnia1.org/granulometria/)
+- [Injecoes](https://embu-das-artes.geotecnia1.org/injecoes/)
+- [Investigacao](https://embu-das-artes.geotecnia1.org/investigacao/)
+- [Lab In Situ](https://embu-das-artes.geotecnia1.org/lab-in-situ/)
+- [Masw](https://embu-das-artes.geotecnia1.org/masw/)
+- [Melhoramento](https://embu-das-artes.geotecnia1.org/melhoramento/)
+- [Monitoramento Escavacoes](https://embu-das-artes.geotecnia1.org/monitoramento-escavacoes/)
+- [Muros Contencao](https://embu-das-artes.geotecnia1.org/muros-contencao/)
+- [Pavimento Rigido](https://embu-das-artes.geotecnia1.org/pavimento-rigido/)
+- [Pocos Inspecao](https://embu-das-artes.geotecnia1.org/pocos-inspecao/)
+- [Refracao Sismica](https://embu-das-artes.geotecnia1.org/refracao-sismica/)
+- [Resistividade](https://embu-das-artes.geotecnia1.org/resistividade/)
+- [Sapatas](https://embu-das-artes.geotecnia1.org/sapatas/)
+- [Taludes](https://embu-das-artes.geotecnia1.org/taludes/)
+- [Tuneis Solo Mole](https://embu-das-artes.geotecnia1.org/tuneis-solo-mole/)
+- [Vibrocompactacao](https://embu-das-artes.geotecnia1.org/vibrocompactacao/)
+
+## Contact
+- Website: https://embu-das-artes.geotecnia1.org/
+
+## About
+This site provides geotechnical engineering services in Embu das Artes, Brasil.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
